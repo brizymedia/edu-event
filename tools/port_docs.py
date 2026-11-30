@@ -31,8 +31,8 @@ CODE_PRE = 'EE-'                                    # 계약 번호 앞글자
 BLOG     = 'https://blog.naver.com/event_edu'
 
 # 서버(앱스 스크립트) — 배포하면 주소를 넣고 다시 돌린다. 비어 있으면 서버 없이 동작(저장함은 이 기기만, 계약은 긴 링크).
-CONTRACT_URL = ''   # apps-script/contract 배포 뒤 /exec 주소
-GALLERY_URL  = ''   # apps-script/gallery 배포 뒤 /exec 주소
+CONTRACT_URL = 'https://script.google.com/macros/s/AKfycbz3ToWNlbWlsj05Q-dCxoa6oSBVe3yx3SszDVyM4jNm6YmYIIN8BpdaMLDSwDiVCpmV/exec'   # apps-script/contract 배포 뒤 /exec 주소
+GALLERY_URL  = 'https://script.google.com/macros/s/AKfycbyIPlWqP6xmCyxn_GpkiDWBO7yH6NJIjD4rGrAdXA1LpQFwlzviCgTN_C7E0EF1PGQr/exec'   # apps-script/gallery 배포 뒤 /exec 주소
 
 LOGO_FILE = 'assets/img/favicon.png'                # 머리글에 쓰는 네모 마크
 MAIL_LOGO = HOME + '/assets/img/logo-h-white.png'   # 메일 머리(어두운 바탕용 가로 로고, PNG)
